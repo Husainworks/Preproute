@@ -1,0 +1,44 @@
+@import './assets/css/default.css';
+@import './assets/css/responsive.css';
+
+/* Question Sidebar Mobile Drawer */
+.question-sidebar-toggle {
+  display: none !important;
+}
+
+.question-sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 991px) {
+  .question-sidebar-toggle {
+    display: flex !important;
+  }
+  
+  .question-sidebar-overlay {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+  }
+
+  .question-sidebar-drawer {
+    position: fixed !important;
+    top: 0;
+    right: -300px;
+    bottom: 0;
+    height: 100vh !important;
+    z-index: 999 !important;
+    transition: right 0.3s ease-in-out;
+    background-color: white;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.1);
+  }
+
+  .question-sidebar-drawer.open {
+    right: 0;
+  }
+}

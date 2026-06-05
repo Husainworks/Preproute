@@ -1,0 +1,462 @@
+.container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--color-white);
+}
+
+/* Sidebar */
+.sidebar {
+  display: none;
+  width: 16rem;
+  flex-shrink: 0;
+  border-right: 1px solid var(--color-gray-200);
+  background-color: var(--color-white);
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    display: flex;
+  }
+}
+
+.logoArea {
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+}
+
+.logoContent {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-blue-600);
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.025em;
+}
+
+.navMenu {
+  flex: 1;
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  border-radius: 0.375rem;
+  color: var(--color-gray-600);
+  transition: all 0.2s;
+}
+
+.navItem:hover {
+  background-color: var(--color-gray-50);
+  color: var(--color-gray-900);
+}
+
+.navItemActive {
+  background-color: var(--color-blue-50);
+  color: #1d4ed8;
+}
+
+.navIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+  color: var(--color-gray-400);
+}
+
+.navItemActive .navIcon {
+  color: #1d4ed8;
+}
+
+.navItem:hover .navIcon {
+  color: var(--color-gray-500);
+}
+
+/* Main Content */
+.mainLayout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  overflow: hidden;
+}
+
+.topHeader {
+  height: 5rem;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--color-gray-200);
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 2rem;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.bellBtn {
+  position: relative;
+  padding: 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid var(--color-gray-200);
+  color: var(--color-gray-400);
+  transition: color 0.2s;
+}
+
+.bellBtn:hover {
+  color: var(--color-gray-500);
+}
+
+.bellDot {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: #22c55e;
+  box-shadow: 0 0 0 2px var(--color-white);
+}
+
+.profileWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.profileImg {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 50%;
+  background-color: #ffedd5;
+  object-fit: cover;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.profileName {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.profileRole {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray-500);
+}
+
+/* Scrollable Content */
+.scrollContent {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+.breadcrumb {
+  display: flex;
+  margin-bottom: 2rem;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-gray-500);
+}
+
+.bcList {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.bcLink {
+  transition: color 0.2s;
+}
+
+.bcLink:hover {
+  color: var(--color-gray-700);
+}
+
+.bcCurrent {
+  color: var(--color-gray-900);
+}
+
+.bcIcon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-gray-400);
+}
+
+.tabsGroup {
+  display: inline-flex;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-gray-200);
+  padding: 0.25rem;
+  background-color: var(--color-white);
+  margin-bottom: 2.5rem;
+}
+
+.tabBtn {
+  padding: 0.5rem 1.5rem;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  border-radius: 0.375rem;
+  transition: all 0.2s;
+  color: var(--color-gray-500);
+}
+
+.tabBtn:hover {
+  color: var(--color-gray-700);
+  background-color: var(--color-gray-50);
+}
+
+.tabBtnActive {
+  background-color: var(--color-blue-50);
+  color: var(--color-blue-600);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formLabel {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-gray-700);
+  margin-bottom: 0.5rem;
+}
+
+.inputWrap {
+  position: relative;
+}
+
+.selectInput,
+.textInput {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: 0.375rem;
+  font-size: var(--font-size-sm);
+  box-shadow: var(--shadow-sm);
+}
+.selectInput {
+  appearance: none;
+  color: var(--color-gray-400);
+  padding-right: 2.5rem;
+}
+.textInput {
+  color: var(--color-gray-900);
+}
+.textInput::placeholder {
+  color: var(--color-gray-400);
+}
+
+.selectInput:focus,
+.textInput:focus {
+  outline: none;
+  border-color: var(--color-blue-500);
+  box-shadow: 0 0 0 1px var(--color-blue-500);
+}
+
+.selectIconWrap {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 0.5rem;
+  pointer-events: none;
+  color: var(--color-gray-500);
+}
+
+.radioGroup {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.radioItem {
+  display: flex;
+  align-items: center;
+}
+
+.radioInput {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-blue-600);
+  border-color: var(--color-gray-300);
+}
+
+.radioInput:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+.radioLabel {
+  margin-left: 0.75rem;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-gray-700);
+}
+
+.markingScheme {
+  margin-bottom: 2rem;
+}
+
+.markingTitle {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-gray-700);
+  margin-bottom: 1rem;
+}
+
+.markingGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .markingGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .markingGrid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.stepperInput {
+  padding-right: 2.5rem;
+}
+
+.stepperControls {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding-right: 0.5rem;
+  pointer-events: none;
+}
+
+.stepperIcons {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-gray-400);
+}
+.stepperIcon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.disabledInput {
+  background-color: var(--color-gray-50);
+  color: var(--color-gray-400);
+  cursor: not-allowed;
+}
+
+/* Ant Design Select override to match form input style */
+.antSelect :global(.ant-select-selector) {
+  min-height: 2.375rem !important;
+  border-color: var(--color-gray-300) !important;
+  border-radius: 0.375rem !important;
+  box-shadow: var(--shadow-sm) !important;
+  font-size: var(--font-size-sm) !important;
+  padding: 0.125rem 0.5rem !important;
+}
+
+.antSelect :global(.ant-select-selector):hover {
+  border-color: var(--color-blue-400, #60a5fa) !important;
+}
+
+.antSelect:global(.ant-select-focused) :global(.ant-select-selector) {
+  border-color: var(--color-blue-500) !important;
+  box-shadow: 0 0 0 1px var(--color-blue-500) !important;
+}
+
+.antSelect :global(.ant-select-selection-placeholder) {
+  color: var(--color-gray-400) !important;
+  font-size: var(--font-size-sm) !important;
+}
+
+.antSelect :global(.ant-select-selection-item) {
+  background-color: #e0e7ff !important;
+  color: #4338ca !important;
+  border-color: #c7d2fe !important;
+  border-radius: 9999px !important;
+  font-size: 0.75rem !important;
+}
+
+.actionFooter {
+  padding-top: 2rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  border-top: 1px solid var(--color-gray-100);
+}
+
+.btnCancel {
+  background-color: var(--color-blue-50);
+  color: var(--color-blue-600);
+  padding: 0.625rem 2rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.btnCancel:hover {
+  background-color: #dbeafe;
+}
+
+.btnNext {
+  background-color: var(--color-blue-500);
+  color: var(--color-white);
+  padding: 0.625rem 2.5rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.btnNext:hover {
+  background-color: var(--color-blue-600);
+}

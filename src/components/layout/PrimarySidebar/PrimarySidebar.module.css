@@ -1,0 +1,32 @@
+.sidebar {
+  width: 60px;
+  border-right: 1px solid var(--color-gray-200);
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  gap: 1.5rem;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.iconButton {
+  color: var(--color-gray-400);
+  transition: color 0.2s;
+}
+
+.iconButton:hover {
+  color: var(--color-blue-600);
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.bottomButton {
+  margin-top: auto;
+  padding-top: 1rem;
+}

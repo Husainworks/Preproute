@@ -1,0 +1,33 @@
+.layoutContainer {
+  background-color: var(--color-white);
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainBody {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.contentWrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+}
+
+.mainArea {
+  flex: 1;
+  background-color: var(--color-white);
+  overflow-y: auto;
+  position: relative;
+}
+
+/* Base responsive layout overrides */
+@media (max-width: 991px) {
+  .mainBody {
+    flex-direction: row; /* Still row, but sidebars will handle their own visibility */
+  }
+}
