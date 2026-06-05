@@ -3,7 +3,7 @@ import styles from './ConfirmationScreen.module.css';
 import { MainLayout } from '../../components/layout/MainLayout/MainLayout';
 import { QuestionSidebar } from '../../components/layout/QuestionSidebar/QuestionSidebar';
 import {
-  CheckCircleSvg, ChevronRightSvg, EditSvg, TagSvg,
+  CheckCircleSvg, EditSvg, TagSvg,
   ClockSvg, InfoCircleSvg, FileSvg
 } from '../../data/svgData';
 import { images } from '../../data/imageData';

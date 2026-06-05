@@ -1,6 +1,5 @@
 import React from 'react';
 import styles from './SecondarySidebar.module.css';
-import { LogoSvg } from '../../../data/svgData';
 import { useNavigate, useLocation } from 'react-router-dom';
 
 export const SecondarySidebar: React.FC = () => {

@@ -3,7 +3,6 @@ import styles from './EditTestModal.module.css';
 import { ChevronDownSvg } from '../../data/svgData';
 import { Modal, Select } from 'antd';
 import { api } from '../../utils/api';
-import toast from 'react-hot-toast';
 
 interface EditTestModalProps {
   onClose: () => void;
@@ -140,9 +139,9 @@ export const EditTestModal: React.FC<EditTestModalProps> = ({ onClose, onSave, i
       footer={null}
       closable={false}
       width="100%"
-      style={{ maxWidth: '64rem' }}
+      style={{ maxWidth: '64rem', padding: 0, backgroundColor: 'transparent', boxShadow: 'none' }}
       className="custom-edit-modal"
-      styles={{ body: { padding: 0, backgroundColor: 'transparent' }, content: { padding: 0, backgroundColor: 'transparent', boxShadow: 'none' } }}
+      bodyStyle={{ padding: 0, backgroundColor: 'transparent' }}
       centered
     >
       <div className={styles.modalBox}>

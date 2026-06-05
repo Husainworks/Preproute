@@ -276,7 +276,7 @@ export const AllTestsManagement: React.FC = () => {
             ].filter(Boolean)}
             width={900}
             centered
-            styles={{ padding: '0 24px 24px' }}
+            style={{ padding: '0 24px 24px' }}
           >
             <Tabs defaultActiveKey="overview">
               <TabPane tab="Test Details" key="overview">
